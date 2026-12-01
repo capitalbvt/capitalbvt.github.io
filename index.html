@@ -34,47 +34,50 @@
   },
   "sameAs": [
     "https://www.linkedin.com/in/btranv",
-    "https://x.com/beetranvee"
+    "https://x.com/beetranvee",
+    "https://www.instagram.com/capitalbvt"
   ]
 }
 </script>
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#111;--mute:#6b6b6b;--rule:#d9d9d9;--blue:#0000ee}
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mute:#6b6b6b;--rule:#dcdcdc;--blue:#0000ee;--s1:8px;--s2:16px;--s3:32px;--s4:64px}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Times New Roman",Times,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-main{max-width:620px;margin:0 auto;padding:clamp(56px,11vw,128px) max(6vw,20px) 72px}
-.path{font-size:15px;color:var(--mute);margin:0 0 40px;display:flex;align-items:center;gap:8px}
-.path svg{width:18px;height:15px;flex:none}
-h1{font-weight:400;font-size:clamp(34px,6vw,46px);line-height:1.08;letter-spacing:-.01em;margin:0 0 28px}
-.intro{font-size:clamp(19px,2.4vw,21px);line-height:1.6;margin:0}
-.intro+.intro{margin-top:20px}
-hr{border:0;border-top:1px solid var(--rule);margin:64px 0 8px}
-details{margin-top:44px}
-summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding-right:8px;user-select:none;border-radius:2px}
+main{max-width:620px;margin:0 auto;padding:clamp(64px,11vw,128px) max(6vw,20px) var(--s4)}
+a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:1px dotted var(--ink);outline-offset:2px}
+.meta{font-size:15px;line-height:1.4;color:var(--mute)}
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) 12px}
+.social a,.me{display:inline-flex;align-items:center;gap:var(--s1);min-height:32px;color:var(--mute);text-decoration:none}
+.social a:hover{color:var(--ink);text-decoration:underline}
+.social svg{width:16px;height:16px;flex:none}
+.social svg.fold{width:18px;height:15px}
+.sep{color:#bdbdbd}
+.top{margin:0 0 var(--s3)}
+h1{font-weight:400;font-size:clamp(36px,6vw,46px);line-height:1.08;letter-spacing:-.01em;margin:0 0 var(--s3)}
+.intro{font-size:clamp(19px,2.4vw,21px);line-height:1.55;margin:0}
+.intro+.intro{margin-top:var(--s2)}
+hr{border:0;border-top:1px solid var(--rule);margin:var(--s4) 0 0}
+details{margin-top:var(--s3)}
+summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding-right:var(--s1);user-select:none}
 summary::-webkit-details-marker{display:none}
 summary:focus-visible{outline:1px dotted var(--ink);outline-offset:4px}
-summary h2{font-size:21px;font-weight:400;margin:0;line-height:1.3}
-summary:hover h2{text-decoration:underline}
+summary h2{font-size:clamp(19px,2.4vw,21px);font-weight:400;margin:0;line-height:1.3}
+summary:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .ico{width:34px;height:28px;flex:none}
 .ico .open{display:none}
 details[open] .ico .open{display:inline}
 details[open] .ico .shut{display:none}
-.count{font-size:15px;color:var(--mute)}
-.body{margin:14px 0 0 46px}
-.body p{margin:0 0 6px;font-style:italic;color:var(--mute);font-size:17px}
+.body{margin:var(--s1) 0 0 46px}
+.body p{margin:0 0 var(--s1);color:var(--mute)}
 ul{margin:0;padding:0;list-style:none}
-li{position:relative;padding:5px 0 5px 22px}
+li{position:relative;padding:4px 0 4px 22px}
 li::before{content:"";position:absolute;left:0;top:.95em;width:9px;height:11px;border:1px solid #8a8a8a;background:#fff;box-shadow:inset 0 2px 0 #fff,inset 0 3px 0 #cfcfcf,inset 0 5px 0 #fff,inset 0 6px 0 #cfcfcf}
 .yr{color:var(--mute);white-space:nowrap}
-a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
-a:visited{color:#551a8b}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:1px dotted var(--ink);outline-offset:2px}
-footer{margin-top:80px;font-size:15px;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
-footer .links{display:flex;gap:20px}
-footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px}
-@media(max-width:600px){body{font-size:17px}.body{margin-left:0}summary h2{font-size:20px}hr{margin-top:48px}details{margin-top:36px}}
+footer{margin-top:var(--s4);padding-top:var(--s2);border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s1) var(--s3)}
+@media(max-width:600px){.body{margin-left:0}hr{margin-top:48px}}
 @media(prefers-reduced-motion:no-preference){details[open] .body{animation:drop .22s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}}
 </style>
 </head>
@@ -93,10 +96,27 @@ footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px
       <path d="M2.2 13.5h29.6l-2.6 11.3a1.5 1.5 0 0 1-1.5 1.2H3.7a1.5 1.5 0 0 1-1.5-1.5z" fill="#e8c66a" stroke="#a9842a"/>
       <path d="M3.6 15h26.6" stroke="#f6e3a8" stroke-width="1.2"/>
     </symbol>
+    <symbol id="i-case" viewBox="0 0 16 16">
+      <path d="M5.5 4.5V3a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.5" fill="none" stroke="#7a5a1c"/>
+      <rect x="1.5" y="4.5" width="13" height="9" rx="1" fill="#c9954a" stroke="#7a5a1c"/>
+      <path d="M1.5 8.5h13" stroke="#7a5a1c"/>
+      <rect x="7" y="7.5" width="2" height="2" fill="#f2d98f" stroke="#7a5a1c" stroke-width=".8"/>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 16 16">
+      <path d="M2.5 2.5h11a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H7l-3 3v-3H2.5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z" fill="#fffbe6" stroke="#5a5a5a"/>
+      <path d="M4 5.5h8M4 7.5h5" stroke="#9a9a9a"/>
+    </symbol>
+    <symbol id="i-cam" viewBox="0 0 16 16">
+      <path d="M5 4.5l1-2h4l1 2" fill="#bdbdbd" stroke="#4a4a4a"/>
+      <rect x="1.5" y="4.5" width="13" height="9" rx="1" fill="#d9d9d9" stroke="#4a4a4a"/>
+      <circle cx="8" cy="9" r="3" fill="#5b7fa6" stroke="#2f3f55"/>
+      <circle cx="7" cy="8" r=".9" fill="#dbe8f5"/>
+      <rect x="11.6" y="5.8" width="1.6" height="1" fill="#e8452c"/>
+    </symbol>
   </defs>
 </svg>
 <main>
-  <div class="path"><svg viewBox="0 0 34 28" aria-hidden="true"><use href="#f-shut"/></svg>Me</div>
+  <nav class="social meta top" aria-label="Social links"><span class="me"><svg class="fold" aria-hidden="true"><use href="#f-shut"/></svg>Me</span><span class="sep" aria-hidden="true">/</span><a href="https://www.linkedin.com/in/btranv" rel="me"><svg aria-hidden="true"><use href="#i-case"/></svg>LinkedIn</a><span class="sep" aria-hidden="true">/</span><a href="https://x.com/beetranvee" rel="me"><svg aria-hidden="true"><use href="#i-chat"/></svg>Twitter</a><span class="sep" aria-hidden="true">/</span><a href="https://www.instagram.com/capitalbvt" rel="me"><svg aria-hidden="true"><use href="#i-cam"/></svg>Instagram</a></nav>
 
   <h1>Brian Tran</h1>
   <p class="intro">I'm a designer turned founder, and I've been building startups since 2015. My focus is creating technology that helps people form meaningful relationships offline.</p>
@@ -105,7 +125,7 @@ footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px
   <hr>
 
   <details open>
-    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Before Sector</h2> <span class="count">3 items</span></summary>
+    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Before Sector</h2> <span class="count meta">3 items</span></summary>
     <div class="body"><ul>
       <li>First designer in residence at Kleiner Perkins</li>
       <li>Designed Handshake's first mobile app in 2017</li>
@@ -114,7 +134,7 @@ footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px
   </details>
 
   <details open>
-    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>People I've recruited</h2> <span class="count">3 items</span></summary>
+    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>People I've recruited</h2> <span class="count meta">3 items</span></summary>
     <div class="body"><p>Have gone on to:</p><ul>
       <li>Co-found Retool</li>
       <li>Join the technical staff at DeepMind, Handshake, Clay, and Coinbase</li>
@@ -123,17 +143,17 @@ footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px
   </details>
 
   <details open>
-    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Press</h2> <span class="count">4 items</span></summary>
+    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Press</h2> <span class="count meta">4 items</span></summary>
     <div class="body"><ul>
       <li><a href="https://www.bloomberg.com/news/articles/2026-08-12/can-ai-help-you-make-real-friends-chatbots-now-play-platonic-matchmakers">Bloomberg</a>, <span class="yr">2026</span></li>
-      <li><a href="https://www.wired.com/story/inside-the-gay-tech-mafia/">Wired</a>, <span class="yr">2026</span></li>
+      <li><a href="https://www.wired.com/story/inside-the-gay-tech-mafia/">Wired</a> 🙄, <span class="yr">2026</span></li>
       <li><a href="https://www.nytimes.com/2020/04/06/fashion/mens-fashion-work-from-home.html">The New York Times</a>, <span class="yr">2020</span></li>
       <li><a href="https://time.com/5245706/the-wing-coworking-women-only/">Time</a>, <span class="yr">2018</span></li>
     </ul></div>
   </details>
 
   <details open>
-    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Favorite projects</h2> <span class="count">3 items</span></summary>
+    <summary><svg class="ico" viewBox="0 0 34 28" aria-hidden="true"><use class="shut" href="#f-shut"/><use class="open" href="#f-open"/></svg><h2>Favorite projects</h2> <span class="count meta">3 items</span></summary>
     <div class="body"><ul>
       <li><a href="https://www.instagram.com/p/DaQR7jElsN-/?img_index=3">Fire Island Polaroids</a> with artist Andrew Tess</li>
       <li><a href="https://www.pentagram.com/work/serif">Serif branding system</a> with Pentagram</li>
@@ -141,7 +161,7 @@ footer .bar{flex-basis:100%;height:1px;background:var(--rule);margin-bottom:12px
     </ul></div>
   </details>
 
-  <footer><span class="bar"></span><span class="links"><a href="https://www.linkedin.com/in/btranv" rel="me">LinkedIn</a><a href="https://x.com/beetranvee" rel="me">Twitter</a></span><span>Last updated November 30, 2026</span></footer>
+  <footer class="meta"><nav class="social" aria-label="Social links"><a href="https://www.linkedin.com/in/btranv" rel="me">LinkedIn</a><span class="sep" aria-hidden="true">/</span><a href="https://x.com/beetranvee" rel="me">Twitter</a><span class="sep" aria-hidden="true">/</span><a href="https://www.instagram.com/capitalbvt" rel="me">Instagram</a></nav><span>&copy; 2026 Brian Tran</span></footer>
 </main>
 </body>
 </html>
